@@ -11,9 +11,5 @@ def count_words_in_file(file_path):
         return 0
     except IOError:
         print(f"Error:An error occurred while reading the file '{file_path}'.")
-        return 0
-    
-    if __name__ =="__main__":
-        file_path = input('Enter the path to the txt file:')
-        count_words_in_file(file_path)
+
     
